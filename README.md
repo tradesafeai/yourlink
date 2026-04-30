@@ -2,7 +2,7 @@
 
 A dark, elegant link-in-bio page. Not another Linktree clone.
 
-**[See it live](https://rebrand.ly/Notofworks7)**
+**[See it live](https://rebrand.ly/Notofworks)**
 
 ## Features
 - Dark bento grid that fills the viewport
